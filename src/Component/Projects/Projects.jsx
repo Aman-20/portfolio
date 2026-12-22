@@ -93,7 +93,7 @@ const Projects = () => {
             </div>
 
             <div className={styles.cardbtn}>
-                <a href='https://nodejs-url-shortener-crt6.onrender.com' target='_blank'>Demo</a>
+                <a href='https://nibly.onrender.com' target='_blank'>Demo</a>
                 <a href='https://github.com/Aman-20/nodejs-url-shortener.git' target='_blank'>Source</a>
             </div>
         </div>
@@ -115,8 +115,8 @@ const Projects = () => {
             </div>
 
             <div className={styles.cardbtn}>
-                <a href='https://nodejs-blog-rest-api.onrender.com' target='_blank'>Demo</a>
-                <a href='https://github.com/Aman-20/nodejs-blog-rest-api.git' target='_blank'>Source</a>
+                <a href='https://blogfork.onrender.com' target='_blank'>Demo</a>
+                <a href='https://github.com/Aman-20/nodejs-blog-platform.git' target='_blank'>Source</a>
             </div>
         </div>
 
