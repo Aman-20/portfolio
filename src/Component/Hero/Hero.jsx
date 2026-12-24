@@ -18,7 +18,7 @@ const Hero = () => {
 
             <Link className={styles.btn} to='projects' smooth={true} duration={500}>Projects</Link>
 
-            <a className={styles.btn} href="https://res.cloudinary.com/dp55vvd7j/image/upload/v1789739232/userFiles/lecspqzotb5abtgfmi2x.pdf" target='_blank' title='Resume'>Resume</a>
+            <a className={styles.btn} href="/assets/resume/aman_resume.pdf" target='_blank' rel="noopener noreferrer" title='Resume'>Resume</a>
 
             </div>
             
